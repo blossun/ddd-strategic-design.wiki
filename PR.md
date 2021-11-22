@@ -1,4 +1,4 @@
-## Step1 용어사전 정리학
+## Step1 용어사전 정리하기
 * https://github.com/next-step/ddd-strategic-design/pull/72
 
 ## Step2 모델링하기
